@@ -10,7 +10,7 @@ Entrypoint=["/bin/sh", "/opt/traefik/bin/docker-entrypoint-override.sh"]
 
 # User
 #User=
-LogDriver=${LOG_DRIVER}
+# LogDriver=${LOG_DRIVER}
 
 # Volumes
 Volume=${DOCKER_SOCKET_PATH}:/var/run/docker.sock:ro

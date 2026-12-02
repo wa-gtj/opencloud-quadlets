@@ -8,7 +8,7 @@ Image=${YJS_DOCKER_IMAGE}:${YJS_DOCKER_TAG}
 
 # User
 UserNS=keep-id:uid=1000,gid=1000
-LogDriver=${LOG_DRIVER}
+# LogDriver=${LOG_DRIVER}
 
 # Network
 Network=opencloud-net
